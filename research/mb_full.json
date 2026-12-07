@@ -1,0 +1,435 @@
+{
+  "sort-name": "ONDA ANDAR",
+  "tags": [],
+  "disambiguation": "",
+  "area": {
+    "id": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+    "type-id": null,
+    "type": null,
+    "name": "Russia",
+    "iso-3166-1-codes": [
+      "RU"
+    ],
+    "disambiguation": "",
+    "sort-name": "Russia"
+  },
+  "gender-id": "36d3d30a-839d-3eda-8cb3-29be4384e4a9",
+  "end-area": null,
+  "id": "4ede6551-ea3e-4137-bea3-fffbbc0b6bf5",
+  "life-span": {
+    "ended": false,
+    "end": null,
+    "begin": "2003-03-24"
+  },
+  "country": "RU",
+  "isnis": [],
+  "begin-area": {
+    "name": "Sankt-Peterburg",
+    "type-id": null,
+    "id": "808e1ef8-5390-4300-a615-c4df977cc349",
+    "type": null,
+    "sort-name": "Sankt-Peterburg",
+    "iso-3166-2-codes": [
+      "RU-SPE"
+    ],
+    "disambiguation": ""
+  },
+  "aliases": [],
+  "ipis": [],
+  "gender": "Male",
+  "name": "ONDA ANDAR",
+  "relations": [
+    {
+      "target-type": "url",
+      "begin": null,
+      "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+      "url": {
+        "resource": "https://open.spotify.com/artist/2gGvBjb55mnnbQO2gNQSLo",
+        "id": "d7d89c63-7707-4240-ae3c-5b0b67913c42"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "forward"
+    },
+    {
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "769085a1-c2f7-4c24-a532-2375a77693bd",
+      "url": {
+        "resource": "https://www.deezer.com/artist/285630331",
+        "id": "e0d8c88a-858f-411c-9a57-7cf4d4ff1f58"
+      },
+      "attributes": [],
+      "type": "free streaming",
+      "target-type": "url",
+      "begin": null
+    },
+    {
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "begin": null,
+      "target-type": "url",
+      "type": "lyrics",
+      "attributes": [],
+      "url": {
+        "resource": "https://genius.com/artists/Onda-andar",
+        "id": "92564c47-0d88-42ea-b800-020d1c44c176"
+      },
+      "type-id": "e4d73442-3762-45a8-905c-401da65544ed",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null
+    },
+    {
+      "begin": null,
+      "target-type": "url",
+      "attributes": [],
+      "type": "social network",
+      "url": {
+        "resource": "https://t.me/spikesms2016#",
+        "id": "4093faa9-3f85-4b9b-9d8c-a6494825d328"
+      },
+      "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": ""
+    },
+    {
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "begin": null,
+      "target-type": "url",
+      "type": "social network",
+      "attributes": [],
+      "type-id": "99429741-f3f6-484b-84f8-23af51991770",
+      "url": {
+        "resource": "https://vk.ru/club195470999",
+        "id": "8c4301cb-fed0-471c-91c3-c2740e115ae0"
+      }
+    },
+    {
+      "attribute-ids": {},
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "target-type": "url",
+      "begin": null,
+      "type-id": "89e4a949-0976-440d-bda1-5f772c1e5710",
+      "url": {
+        "id": "85c3b554-f7cf-4ebb-a673-0aa68d68e36d",
+        "resource": "https://soundcloud.com/onda_andar"
+      },
+      "attributes": [],
+      "type": "soundcloud",
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "forward"
+    },
+    {
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "end": null,
+      "ended": false,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "type-id": "63cc5d1f-f096-4c94-a43f-ecb32ea94161",
+      "url": {
+        "resource": "https://music.apple.com/us/artist/1773331749",
+        "id": "fbf8559b-d63f-4943-ae97-5d1d2ea795d5"
+      },
+      "type": "streaming",
+      "attributes": [],
+      "target-type": "url",
+      "begin": null
+    },
+    {
+      "target-type": "url",
+      "begin": null,
+      "url": {
+        "id": "2c06f901-3c11-473d-b08b-02d3e2b54060",
+        "resource": "https://music.youtube.com/channel/UCejLdc9Key38LT0OzLQt4Pw"
+      },
+      "type-id": "631712a0-7525-42ba-b7a3-605aa7a238c4",
+      "attributes": [],
+      "type": "youtube music",
+      "attribute-ids": {},
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": ""
+    }
+  ],
+  "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+  "type": "Person",
+  "release-groups": [
+    {
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "secondary-type-ids": [],
+      "aliases": [],
+      "id": "7db8433b-092a-4d89-8830-792325c7bfa1",
+      "primary-type": "Album",
+      "first-release-date": "2024-11-08",
+      "title": "pharaohseason",
+      "tags": [],
+      "secondary-types": [],
+      "disambiguation": ""
+    },
+    {
+      "id": "7a4648c5-2811-4ca7-9810-9c924e6b5588",
+      "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+      "aliases": [],
+      "secondary-type-ids": [],
+      "disambiguation": "",
+      "title": "KIDSCRY2DAY",
+      "first-release-date": "2026-02-13",
+      "primary-type": "Album",
+      "secondary-types": [],
+      "tags": []
+    },
+    {
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-type-ids": [],
+      "aliases": [],
+      "id": "5982d28b-2ca1-48a0-9948-255bba937e77",
+      "primary-type": "Single",
+      "first-release-date": "2024-10-11",
+      "title": "Интернет человек #2016",
+      "tags": [],
+      "secondary-types": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "secondary-types": [],
+      "tags": [],
+      "title": "One Star #2016",
+      "primary-type": "Single",
+      "first-release-date": "2024-10-25",
+      "id": "6426ed02-c301-4406-8dbb-52c5db0488a4",
+      "secondary-type-ids": [],
+      "aliases": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    {
+      "title": "Музыка маяка #2016",
+      "primary-type": "Single",
+      "first-release-date": "2025-02-21",
+      "tags": [],
+      "secondary-types": [],
+      "disambiguation": "",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-type-ids": [],
+      "aliases": [],
+      "id": "6d27681e-cfdd-4e0c-8913-7810d40442c3"
+    },
+    {
+      "disambiguation": "",
+      "tags": [],
+      "secondary-types": [],
+      "title": "stay_bottom #2016",
+      "primary-type": "Single",
+      "first-release-date": "2025-02-28",
+      "id": "80a4cedf-fc89-4f03-98fb-4e831d41b319",
+      "aliases": [],
+      "secondary-type-ids": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    {
+      "secondary-type-ids": [],
+      "aliases": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "id": "6f69ec9f-c236-4a04-a94b-91540253ed48",
+      "tags": [],
+      "secondary-types": [],
+      "first-release-date": "2025-03-07",
+      "primary-type": "Single",
+      "title": "MyNokia Tool 1",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "title": "warzone #2016",
+      "primary-type": "Single",
+      "first-release-date": "2025-04-10",
+      "secondary-types": [],
+      "tags": [],
+      "id": "104ad487-1945-426e-8084-a15a62522e89",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-type-ids": [],
+      "aliases": []
+    },
+    {
+      "aliases": [],
+      "secondary-type-ids": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "id": "e8ad6074-3f82-419d-93dd-c072ba1bca91",
+      "tags": [],
+      "secondary-types": [],
+      "title": "linux champion",
+      "first-release-date": "2025-05-03",
+      "primary-type": "Single",
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "title": "cachalot",
+      "primary-type": "Single",
+      "first-release-date": "2025-05-07",
+      "tags": [],
+      "secondary-types": [],
+      "id": "6f2974e4-7714-4909-aa55-05a062b52597",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "aliases": [],
+      "secondary-type-ids": []
+    },
+    {
+      "tags": [],
+      "secondary-types": [],
+      "title": "a milli",
+      "primary-type": "Single",
+      "first-release-date": "2025-06-27",
+      "disambiguation": "",
+      "aliases": [],
+      "secondary-type-ids": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "id": "e2ad1c27-293b-43a2-83d3-16593d69b1f7"
+    },
+    {
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-type-ids": [],
+      "aliases": [],
+      "id": "a9194fee-43d4-45a2-af89-c111bcab5180",
+      "first-release-date": "2025-07-17",
+      "primary-type": "Single",
+      "title": "RANE",
+      "secondary-types": [],
+      "tags": [],
+      "disambiguation": ""
+    },
+    {
+      "title": "Analog Angels",
+      "primary-type": "Single",
+      "first-release-date": "2025-08-22",
+      "secondary-types": [],
+      "tags": [],
+      "disambiguation": "",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "aliases": [],
+      "secondary-type-ids": [],
+      "id": "123053dd-dca1-4fe1-8109-8a150b6f070c"
+    },
+    {
+      "aliases": [],
+      "secondary-type-ids": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "id": "ca3ceb0c-24a1-49a9-bc23-17a11fc8351a",
+      "secondary-types": [],
+      "tags": [],
+      "title": "moR th3 #STranger",
+      "primary-type": "Single",
+      "first-release-date": "2025-10-01",
+      "disambiguation": ""
+    },
+    {
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "aliases": [],
+      "secondary-type-ids": [],
+      "id": "52fca732-dc03-45c1-aaa0-994cf8637380",
+      "title": "type london",
+      "first-release-date": "2025-10-03",
+      "primary-type": "Single",
+      "secondary-types": [],
+      "tags": [],
+      "disambiguation": ""
+    },
+    {
+      "disambiguation": "",
+      "tags": [],
+      "secondary-types": [],
+      "title": "red weather",
+      "primary-type": "Single",
+      "first-release-date": "2025-10-17",
+      "id": "f8c3c887-e6f5-43b6-a03d-73a39db6d011",
+      "secondary-type-ids": [],
+      "aliases": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+    },
+    {
+      "secondary-types": [],
+      "tags": [],
+      "title": "330",
+      "first-release-date": "2025-11-07",
+      "primary-type": "Single",
+      "disambiguation": "",
+      "aliases": [],
+      "secondary-type-ids": [],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "id": "6e5775eb-74af-4643-8a3a-89b1b18a1695"
+    },
+    {
+      "primary-type": "Single",
+      "first-release-date": "2026-05-22",
+      "title": "Ночное кафе",
+      "secondary-types": [],
+      "tags": [],
+      "disambiguation": "",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "secondary-type-ids": [],
+      "aliases": [],
+      "id": "a47b6a30-e133-48c1-99a9-8f1123300850"
+    },
+    {
+      "title": "one way ticket",
+      "first-release-date": "2026-09-18",
+      "primary-type": "Single",
+      "secondary-types": [],
+      "tags": [],
+      "disambiguation": "",
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "aliases": [],
+      "secondary-type-ids": [],
+      "id": "dde80bb1-abfb-4c97-acb5-670909d11b08"
+    },
+    {
+      "tags": [],
+      "secondary-types": [
+        "Remix"
+      ],
+      "title": "cachalot (cry 4 me remix)",
+      "first-release-date": "2026-02-27",
+      "primary-type": "Single",
+      "disambiguation": "",
+      "aliases": [],
+      "secondary-type-ids": [
+        "0c60f497-ff81-3818-befd-abfc84a4858b"
+      ],
+      "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+      "id": "3f9f7f52-07d4-4582-8fd0-b61b6b44771c"
+    }
+  ]
+}

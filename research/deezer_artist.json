@@ -1,0 +1,16 @@
+{
+  "id": 285630331,
+  "name": "ONDA ANDAR",
+  "link": "https://www.deezer.com/artist/285630331",
+  "share": "https://www.deezer.com/artist/285630331?utm_source=deezer&utm_content=artist-285630331&utm_term=0_1796600849&utm_medium=web",
+  "picture": "https://api.deezer.com/artist/285630331/image",
+  "picture_small": "https://cdn-images.dzcdn.net/images/artist/3da00c3da3bd1e815579e3474115208b/56x56-000000-80-0-0.jpg",
+  "picture_medium": "https://cdn-images.dzcdn.net/images/artist/3da00c3da3bd1e815579e3474115208b/250x250-000000-80-0-0.jpg",
+  "picture_big": "https://cdn-images.dzcdn.net/images/artist/3da00c3da3bd1e815579e3474115208b/500x500-000000-80-0-0.jpg",
+  "picture_xl": "https://cdn-images.dzcdn.net/images/artist/3da00c3da3bd1e815579e3474115208b/1000x1000-000000-80-0-0.jpg",
+  "nb_album": 19,
+  "nb_fan": 1300,
+  "radio": true,
+  "tracklist": "https://api.deezer.com/artist/285630331/top?limit=50",
+  "type": "artist"
+}

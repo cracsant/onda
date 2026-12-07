@@ -1,0 +1,12 @@
+.git
+.github
+node_modules
+dist
+research
+*.tsbuildinfo
+*.log
+.DS_Store
+README.md
+start.sh
+Dockerfile
+docker-compose.yml
