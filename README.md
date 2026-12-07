@@ -8,20 +8,43 @@
 
 ## Запуск через Docker / Docker Compose (рекомендуется)
 
-### Из готового образа GitHub Container Registry (GHCR)
+### Пример `docker-compose.yml` (из готового образа GHCR)
+
+Создайте файл `docker-compose.yml` (без клонирования репозитория):
+
+```yaml
+services:
+  onda-os:
+    image: ghcr.io/cracsant/onda:latest
+    container_name: onda-os-2003
+    ports:
+      - "${ONDA_PORT:-8080}:80"
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/healthz >/dev/null 2>&1 || exit 1"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+```
+
+Затем запустите контейнер:
 
 ```bash
 docker compose up -d
 ```
+
 После запуска проект откроется на **http://localhost:8080** (порт можно сменить через `ONDA_PORT=3000 docker compose up -d`).
 
-Или одной командой без клонирования репозитория:
+Или одной командой без `docker-compose.yml`:
 
 ```bash
 docker run -d --name onda-os-2003 -p 8080:80 --restart unless-stopped ghcr.io/cracsant/onda:latest
 ```
 
 ### Локальная сборка Docker-образа из исходников
+
+В репозитории уже лежит [docker-compose.yml](./docker-compose.yml) с секцией `build`:
 
 ```bash
 docker compose up -d --build
